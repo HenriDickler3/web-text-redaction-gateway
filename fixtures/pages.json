@@ -1,0 +1,23 @@
+{
+  "origin": "original fictional fixtures",
+  "pages": [
+    {
+      "url": "https://docs.example.test/1",
+      "path": "note.md",
+      "format": "markdown",
+      "task_status": "completed",
+      "success": true,
+      "http_status": 200,
+      "truncated": false
+    },
+    {
+      "url": "https://docs.example.test/2",
+      "path": "missing.md",
+      "format": "markdown",
+      "task_status": "completed",
+      "success": true,
+      "http_status": 200,
+      "truncated": true
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "scope": "configured transformation only; unmatched sensitive data may remain",
+  "summary": {
+    "pages": 2,
+    "transformed": 1,
+    "review": 1,
+    "replacement_spans": 6
+  },
+  "pages": [
+    {
+      "page": 1,
+      "status": "transformed",
+      "reason": null,
+      "path": "page-001.md",
+      "rule_counts": [
+        {
+          "rule": 1,
+          "matches": 1
+        },
+        {
+          "rule": 2,
+          "matches": 1
+        },
+        {
+          "rule": 3,
+          "matches": 0
+        },
+        {
+          "rule": 4,
+          "matches": 2
+        },
+        {
+          "rule": 5,
+          "matches": 2
+        }
+      ],
+      "replacement_spans": 6,
+      "input_characters": 302,
+      "output_characters": 267
+    },
+    {
+      "page": 2,
+      "status": "review",
+      "reason": "incomplete_observation"
+    }
+  ]
+}

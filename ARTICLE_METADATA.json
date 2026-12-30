@@ -1,0 +1,16 @@
+{
+  "title": "Redact Collected Web Text Before an LLM Call",
+  "meta_title": "Redact Collected Web Text Before an LLM Call",
+  "description": "Apply explicit redaction rules to collected Markdown, preserve uncertain input states, and write transformed text with reports that omit matched values.",
+  "slug": "web-text-redaction-gateway",
+  "date": "2026-12-30",
+  "status": "draft",
+  "author": "repository-owner",
+  "keywords": [
+    "web text redaction gateway",
+    "python",
+    "web data",
+    "source evidence"
+  ],
+  "canonical_url": "https://github.com/Arritola92/web-text-redaction-gateway"
+}

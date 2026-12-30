@@ -1,0 +1,10 @@
+{
+  "name": "web-text-redaction-gateway",
+  "description": "Apply explicit redaction rules to collected Markdown, preserve uncertain input states, and write transformed text with reports that omit matched values.",
+  "topics": [
+    "python",
+    "web-scraping",
+    "data-quality",
+    "nstdata"
+  ]
+}
